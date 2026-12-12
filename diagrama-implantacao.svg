@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 730" width="1100" height="730" font-family="Arial, Helvetica, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#334155" stroke-width="1.5"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#dc2626" stroke-width="1.5"/></marker></defs>
+<rect width="1100" height="730" fill="#fff"/>
+<text x="30" y="26" font-size="21" font-weight="bold" fill="#0f172a">Diagrama de Implantação UML – StreamBR na AWS (região sa-east-1)</text>
+<rect x="420" y="36" width="660" height="665" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="1.6" stroke-dasharray="8 5"/>
+<text x="432" y="54" font-size="12" font-weight="bold" fill="#475569">Região AWS sa-east-1 (São Paulo)</text>
+<rect x="440" y="165" width="620" height="445" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="452" y="182" font-size="12" font-weight="bold" fill="#1d4ed8">VPC (rede privada)</text>
+<rect x="450" y="190" width="600" height="70" rx="4" fill="#f1f5f9" stroke="#cbd5e1"/>
+<text x="1042" y="204" font-size="10" fill="#64748b" text-anchor="end">Sub-rede pública</text>
+<rect x="450" y="268" width="600" height="150" rx="4" fill="#f1f5f9" stroke="#cbd5e1"/>
+<text x="1042" y="282" font-size="10" fill="#64748b" text-anchor="end">Sub-rede privada – aplicação</text>
+<rect x="450" y="436" width="600" height="168" rx="4" fill="#f1f5f9" stroke="#cbd5e1"/>
+<text x="1042" y="450" font-size="10" fill="#64748b" text-anchor="end">Sub-rede privada – dados</text>
+<line x1="170" y1="220" x2="470" y2="220" stroke="#334155" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="302.0" y="211.0" width="36.0" height="16" fill="#fff"/>
+<text x="320.0" y="223.0" font-size="11" fill="#334155" text-anchor="middle">HTTPS</text>
+<line x1="170" y1="105" x2="470" y2="205" stroke="#334155" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="262.0" y="142.0" width="36.0" height="16" fill="#fff"/>
+<text x="280.0" y="154.0" font-size="11" fill="#334155" text-anchor="middle">HTTPS</text>
+<line x1="95" y1="265" x2="230" y2="645" stroke="#334155" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="138.1" y="436.0" width="24.799999999999997" height="16" fill="#fff"/>
+<text x="150.5" y="448.0" font-size="11" fill="#334155" text-anchor="middle">HLS</text>
+<line x1="470" y1="345" x2="305" y2="110" stroke="#334155" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="364.7" y="198.5" width="97.6" height="16" fill="#fff"/>
+<text x="413.5" y="210.5" font-size="11" fill="#334155" text-anchor="middle">HTTPS (cobrança)</text>
+<line x1="555" y1="250" x2="555" y2="295" stroke="#334155" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="545" y1="418" x2="545" y2="455" stroke="#334155" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="550.6" y="427.5" width="24.799999999999997" height="16" fill="#fff"/>
+<text x="563.0" y="439.5" font-size="11" fill="#334155" text-anchor="middle">SQL</text>
+<line x1="700" y1="418" x2="710" y2="455" stroke="#334155" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="707.0" y="427.5" width="36.0" height="16" fill="#fff"/>
+<text x="725.0" y="439.5" font-size="11" fill="#334155" text-anchor="middle">cache</text>
+<line x1="780" y1="418" x2="875" y2="455" stroke="#334155" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="829.5" y="427.5" width="36.0" height="16" fill="#fff"/>
+<text x="847.5" y="439.5" font-size="11" fill="#334155" text-anchor="middle">busca</text>
+<line x1="545" y1="515" x2="545" y2="540" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#r)"/>
+<text x="556" y="531" font-size="10" fill="#dc2626">replicação</text>
+<line x1="1010" y1="415" x2="1010" y2="625" stroke="#334155" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="980.8" y="511.0" width="58.4" height="16" fill="#fff"/>
+<text x="1010.0" y="523.0" font-size="11" fill="#334155" text-anchor="middle">grava HLS</text>
+<line x1="390" y1="650" x2="900" y2="655" stroke="#334155" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="596.2" y="635.5" width="97.6" height="16" fill="#fff"/>
+<text x="645.0" y="647.5" font-size="11" fill="#334155" text-anchor="middle">origem (leitura)</text>
+<line x1="780" y1="295" x2="900" y2="125" stroke="#334155" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#a)"/>
+<text x="826" y="216" font-size="11" fill="#334155" text-anchor="end">evento</text>
+<line x1="935" y1="295" x2="975" y2="125" stroke="#334155" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#a)"/>
+<text x="962" y="262" font-size="11" fill="#334155" text-anchor="start">consome</text>
+<polygon points="20,175 30,167 180,167 170,175" fill="#fff" stroke="#334155" stroke-width="1.4"/>
+<polygon points="170,175 180,167 180,257 170,265" fill="#cbd5e1" stroke="#334155" stroke-width="1.4"/>
+<rect x="20" y="175" width="150" height="90" fill="#dbeafe" stroke="#334155" stroke-width="1.6"/>
+<text x="95.0" y="190" font-size="10" fill="#475569" text-anchor="middle">«device»</text>
+<text x="95.0" y="205" font-size="12.5" font-weight="bold" fill="#0f172a" text-anchor="middle">Dispositivo do usuário</text>
+<text x="95.0" y="219" font-size="10.5" fill="#334155" text-anchor="middle">App Cliente (Web/Mobile/TV)</text>
+<polygon points="20,55 30,47 180,47 170,55" fill="#fff" stroke="#334155" stroke-width="1.4"/>
+<polygon points="170,55 180,47 180,137 170,145" fill="#cbd5e1" stroke="#334155" stroke-width="1.4"/>
+<rect x="20" y="55" width="150" height="90" fill="#dbeafe" stroke="#334155" stroke-width="1.6"/>
+<text x="95.0" y="70" font-size="10" fill="#475569" text-anchor="middle">«device»</text>
+<text x="95.0" y="85" font-size="12.5" font-weight="bold" fill="#0f172a" text-anchor="middle">Estação de trabalho</text>
+<text x="95.0" y="99" font-size="10.5" fill="#334155" text-anchor="middle">Painel Admin</text>
+<polygon points="230,40 240,32 390,32 380,40" fill="#fff" stroke="#334155" stroke-width="1.4"/>
+<polygon points="380,40 390,32 390,102 380,110" fill="#cbd5e1" stroke="#334155" stroke-width="1.4"/>
+<rect x="230" y="40" width="150" height="70" fill="#e5e7eb" stroke="#334155" stroke-width="1.6"/>
+<text x="305.0" y="55" font-size="10" fill="#475569" text-anchor="middle">«external system»</text>
+<text x="305.0" y="70" font-size="12.5" font-weight="bold" fill="#0f172a" text-anchor="middle">Gateway de Pagamento</text>
+<text x="305.0" y="84" font-size="10.5" fill="#334155" text-anchor="middle">SaaS de terceiros</text>
+<polygon points="230,610 240,602 390,602 380,610" fill="#fff" stroke="#334155" stroke-width="1.4"/>
+<polygon points="380,610 390,602 390,672 380,680" fill="#cbd5e1" stroke="#334155" stroke-width="1.4"/>
+<rect x="230" y="610" width="150" height="70" fill="#fef3c7" stroke="#334155" stroke-width="1.6"/>
+<text x="305.0" y="625" font-size="10" fill="#475569" text-anchor="middle">«execution environment»</text>
+<text x="305.0" y="640" font-size="12.5" font-weight="bold" fill="#0f172a" text-anchor="middle">CDN (CloudFront)</text>
+<text x="305.0" y="654" font-size="10.5" fill="#334155" text-anchor="middle">cache de segmentos HLS</text>
+<polygon points="470,195 480,187 650,187 640,195" fill="#fff" stroke="#334155" stroke-width="1.4"/>
+<polygon points="640,195 650,187 650,247 640,255" fill="#cbd5e1" stroke="#334155" stroke-width="1.4"/>
+<rect x="470" y="195" width="170" height="60" fill="#fef3c7" stroke="#334155" stroke-width="1.6"/>
+<text x="555.0" y="210" font-size="10" fill="#475569" text-anchor="middle">«execution environment»</text>
+<text x="555.0" y="225" font-size="12.5" font-weight="bold" fill="#0f172a" text-anchor="middle">Application Load Balancer</text>
+<text x="555.0" y="239" font-size="10.5" fill="#334155" text-anchor="middle">API Gateway / balanceamento</text>
+<polygon points="470,295 480,287 810,287 800,295" fill="#fff" stroke="#334155" stroke-width="1.4"/>
+<polygon points="800,295 810,287 810,407 800,415" fill="#cbd5e1" stroke="#334155" stroke-width="1.4"/>
+<rect x="470" y="295" width="330" height="120" fill="#dcfce7" stroke="#334155" stroke-width="1.6"/>
+<text x="635.0" y="310" font-size="10" fill="#475569" text-anchor="middle">«execution environment»</text>
+<text x="635.0" y="325" font-size="12.5" font-weight="bold" fill="#0f172a" text-anchor="middle">ECS Fargate – Serviço Web</text>
+<rect x="485" y="355" width="145" height="46" rx="3" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+<text x="557" y="371" font-size="10" fill="#475569" text-anchor="middle">«artifact» Docker</text><text x="557" y="388" font-size="11" font-weight="bold" fill="#0f172a" text-anchor="middle">Monolito Modular (AZ-a)</text>
+<rect x="645" y="355" width="145" height="46" rx="3" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+<text x="717" y="371" font-size="10" fill="#475569" text-anchor="middle">«artifact» Docker</text><text x="717" y="388" font-size="11" font-weight="bold" fill="#0f172a" text-anchor="middle">Monolito Modular (AZ-b)</text>
+<polygon points="830,295 840,287 1050,287 1040,295" fill="#fff" stroke="#334155" stroke-width="1.4"/>
+<polygon points="1040,295 1050,287 1050,407 1040,415" fill="#cbd5e1" stroke="#334155" stroke-width="1.4"/>
+<rect x="830" y="295" width="210" height="120" fill="#dcfce7" stroke="#334155" stroke-width="1.6"/>
+<text x="935.0" y="310" font-size="10" fill="#475569" text-anchor="middle">«execution environment»</text>
+<text x="935.0" y="325" font-size="12.5" font-weight="bold" fill="#0f172a" text-anchor="middle">ECS Fargate Spot – Workers</text>
+<rect x="845" y="355" width="180" height="46" rx="3" fill="#fff" stroke="#334155" stroke-width="1.2"/><text x="935" y="371" font-size="10" fill="#475569" text-anchor="middle">«artifact» Docker</text><text x="935" y="388" font-size="11" font-weight="bold" fill="#0f172a" text-anchor="middle">Worker de Transcodificação</text>
+<polygon points="470,455 480,447 630,447 620,455" fill="#fff" stroke="#334155" stroke-width="1.4"/>
+<polygon points="620,455 630,447 630,507 620,515" fill="#cbd5e1" stroke="#334155" stroke-width="1.4"/>
+<rect x="470" y="455" width="150" height="60" fill="#fce7f3" stroke="#334155" stroke-width="1.6"/>
+<text x="545.0" y="470" font-size="10" fill="#475569" text-anchor="middle">«device»</text>
+<text x="545.0" y="485" font-size="12.5" font-weight="bold" fill="#0f172a" text-anchor="middle">RDS PostgreSQL</text>
+<text x="545.0" y="499" font-size="10.5" fill="#334155" text-anchor="middle">Primário (AZ-a)</text>
+<polygon points="635,455 645,447 795,447 785,455" fill="#fff" stroke="#334155" stroke-width="1.4"/>
+<polygon points="785,455 795,447 795,507 785,515" fill="#cbd5e1" stroke="#334155" stroke-width="1.4"/>
+<rect x="635" y="455" width="150" height="60" fill="#fef3c7" stroke="#334155" stroke-width="1.6"/>
+<text x="710.0" y="470" font-size="10" fill="#475569" text-anchor="middle">«device»</text>
+<text x="710.0" y="485" font-size="12.5" font-weight="bold" fill="#0f172a" text-anchor="middle">ElastiCache Redis</text>
+<text x="710.0" y="499" font-size="10.5" fill="#334155" text-anchor="middle">Cache</text>
+<polygon points="800,455 810,447 960,447 950,455" fill="#fff" stroke="#334155" stroke-width="1.4"/>
+<polygon points="950,455 960,447 960,507 950,515" fill="#cbd5e1" stroke="#334155" stroke-width="1.4"/>
+<rect x="800" y="455" width="150" height="60" fill="#dcfce7" stroke="#334155" stroke-width="1.6"/>
+<text x="875.0" y="470" font-size="10" fill="#475569" text-anchor="middle">«device»</text>
+<text x="875.0" y="485" font-size="12.5" font-weight="bold" fill="#0f172a" text-anchor="middle">OpenSearch</text>
+<text x="875.0" y="499" font-size="10.5" fill="#334155" text-anchor="middle">Serviço de Busca</text>
+<polygon points="470,545 480,537 630,537 620,545" fill="#fff" stroke="#334155" stroke-width="1.4"/>
+<polygon points="620,545 630,537 630,592 620,600" fill="#cbd5e1" stroke="#334155" stroke-width="1.4"/>
+<rect x="470" y="545" width="150" height="55" fill="#fce7f3" stroke="#334155" stroke-width="1.6"/>
+<text x="545.0" y="560" font-size="10" fill="#475569" text-anchor="middle">«device»</text>
+<text x="545.0" y="575" font-size="12.5" font-weight="bold" fill="#0f172a" text-anchor="middle">RDS PostgreSQL</text>
+<text x="545.0" y="589" font-size="10.5" fill="#334155" text-anchor="middle">Réplica (AZ-b)</text>
+<polygon points="900,625 910,617 1060,617 1050,625" fill="#fff" stroke="#334155" stroke-width="1.4"/>
+<polygon points="1050,625 1060,617 1060,677 1050,685" fill="#cbd5e1" stroke="#334155" stroke-width="1.4"/>
+<rect x="900" y="625" width="150" height="60" fill="#fce7f3" stroke="#334155" stroke-width="1.6"/>
+<text x="975.0" y="640" font-size="10" fill="#475569" text-anchor="middle">«storage»</text>
+<text x="975.0" y="655" font-size="12.5" font-weight="bold" fill="#0f172a" text-anchor="middle">Amazon S3</text>
+<text x="975.0" y="669" font-size="10.5" fill="#334155" text-anchor="middle">Armazenamento de Objetos</text>
+<polygon points="850,60 860,52 1030,52 1020,60" fill="#fff" stroke="#334155" stroke-width="1.4"/>
+<polygon points="1020,60 1030,52 1030,112 1020,120" fill="#cbd5e1" stroke="#334155" stroke-width="1.4"/>
+<rect x="850" y="60" width="170" height="60" fill="#fef3c7" stroke="#334155" stroke-width="1.6"/>
+<text x="935.0" y="75" font-size="10" fill="#475569" text-anchor="middle">«execution environment»</text>
+<text x="935.0" y="90" font-size="12.5" font-weight="bold" fill="#0f172a" text-anchor="middle">Fila (Amazon SQS)</text>
+<text x="935.0" y="104" font-size="10.5" fill="#334155" text-anchor="middle">Fila de Mensagens</text>
+<text x="30" y="718" font-size="11" fill="#64748b">Nós em 3D = ambientes de execução/dispositivos; retângulos internos = artefatos. Tracejado = comunicação assíncrona. Vermelho = replicação.</text><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo5OGQzNWNmMC03ZDMyLTQ5NzQtYTA1NS00MmM5MGNiNjc4M2MAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaLZUZkoY2T2IWIT6J2guypoAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo3ZjY3MGE5ZS01MjAwLTRiODUtODc2Ny05YjM1NjRjYzczNmZscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoaabp3WUVo/GoEYZtRPOM3QAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggpl6sEXdyJM9sCqX2+M04hUBnxIVLthtPzH4SF5ByIpOkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaCAZ9ks3JEGD8v6DZJ3Zk8wAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIJVXlQb56BX4EIVvzlgjbf91408nVHsaYCvbDarhUC6eZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTbEZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjk4ZDM1Y2YwLTdkMzItNDk3NC1hMDU1LTQyYzkwY2I2NzgzYy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjJmMzFjNTI1LWQyN2ItNDhjYS1iOGQ2LWM3NTE1ZDgxNmFmNXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCmXqwRd3Ikz2wKpfb4zTiFQGfEhUu2G0/MfhIXkHIik6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggAklkaKlMip86tYPS3WS/T3ypkf5ikdTOSUUGeGM2riuiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggh/JKuDBg3UqLAN1Fi5nl4635iKuhwbhcHWDBvz+U5jV0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQELcw6mEoKxOVFQRP0RSxMWBlDi981nUUnE2PqRWEGuRK9O37O6PfEAlmuq6m9ypbGdIKT6bBymMndyAXkj3uFw=</c2pa:manifest></metadata></svg>

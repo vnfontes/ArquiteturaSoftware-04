@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 680" width="1100" height="680" font-family="Arial, Helvetica, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#334155" stroke-width="1.5"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#dc2626" stroke-width="1.5"/></marker></defs>
+<rect width="1100" height="680" fill="#fff"/>
+<text x="30" y="34" font-size="21" font-weight="bold" fill="#0f172a">Diagrama de Componentes UML – Plataforma de Streaming (StreamBR)</text>
+<line x1="180" y1="330" x2="250" y2="330" stroke="#334155" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="197.0" y="321.0" width="36.0" height="16" fill="#fff"/>
+<text x="215.0" y="333.0" font-size="11" fill="#334155" text-anchor="middle">HTTPS</text>
+<line x1="105" y1="370" x2="250" y2="555" stroke="#334155" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="132.7" y="453.5" width="69.6" height="16" fill="#fff"/>
+<text x="167.5" y="465.5" font-size="11" fill="#334155" text-anchor="middle">HLS (vídeo)</text>
+<line x1="180" y1="150" x2="325" y2="290" stroke="#334155" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="234.5" y="211.0" width="36.0" height="16" fill="#fff"/>
+<text x="252.5" y="223.0" font-size="11" fill="#334155" text-anchor="middle">HTTPS</text>
+<line x1="400" y1="330" x2="470" y2="330" stroke="#334155" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="419.8" y="321.0" width="30.4" height="16" fill="#fff"/>
+<text x="435.0" y="333.0" font-size="11" fill="#334155" text-anchor="middle">REST</text>
+<line x1="470" y1="215" x2="415" y2="105" stroke="#334155" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="427.3" y="145.0" width="30.4" height="16" fill="#fff"/>
+<text x="442.5" y="157.0" font-size="11" fill="#334155" text-anchor="middle">REST</text>
+<line x1="595" y1="190" x2="595" y2="140" stroke="#334155" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="601.0" y="156.0" width="92.0" height="16" fill="#fff"/>
+<text x="647.0" y="168.0" font-size="11" fill="#334155" text-anchor="middle">consulta/indexa</text>
+<line x1="720" y1="230" x2="800" y2="145" stroke="#334155" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="742.0" y="178.5" width="36.0" height="16" fill="#fff"/>
+<text x="760.0" y="190.5" font-size="11" fill="#334155" text-anchor="middle">cache</text>
+<line x1="720" y1="300" x2="800" y2="300" stroke="#334155" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="747.6" y="291.0" width="24.799999999999997" height="16" fill="#fff"/>
+<text x="760.0" y="303.0" font-size="11" fill="#334155" text-anchor="middle">SQL</text>
+<line x1="875" y1="340" x2="875" y2="400" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#r)"/>
+<rect x="889.0" y="361.0" width="64.0" height="16" fill="#fff"/>
+<text x="921.0" y="373.0" font-size="11" fill="#dc2626" text-anchor="middle">replicação</text>
+<line x1="680" y1="420" x2="900" y2="540" stroke="#334155" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#a)"/>
+<rect x="787.2" y="467.0" width="41.599999999999994" height="16" fill="#fff"/>
+<text x="808.0" y="479.0" font-size="11" fill="#334155" text-anchor="middle">evento</text>
+<line x1="820" y1="572" x2="900" y2="572" stroke="#334155" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#a)"/>
+<rect x="836.4" y="563.0" width="47.199999999999996" height="16" fill="#fff"/>
+<text x="860.0" y="575.0" font-size="11" fill="#334155" text-anchor="middle">consome</text>
+<line x1="670" y1="555" x2="600" y2="555" stroke="#334155" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="605.8" y="546.0" width="58.4" height="16" fill="#fff"/>
+<text x="635.0" y="558.0" font-size="11" fill="#334155" text-anchor="middle">grava HLS</text>
+<line x1="390" y1="555" x2="450" y2="555" stroke="#334155" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="399.2" y="546.0" width="41.599999999999994" height="16" fill="#fff"/>
+<text x="420.0" y="558.0" font-size="11" fill="#334155" text-anchor="middle">origem</text>
+<line x1="525" y1="420" x2="525" y2="520" stroke="#334155" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="533.8" y="461.0" width="86.39999999999999" height="16" fill="#fff"/>
+<text x="577.0" y="473.0" font-size="11" fill="#334155" text-anchor="middle">URLs assinadas</text>
+<rect x="30" y="290" width="150" height="80" rx="3" fill="#dbeafe" stroke="#334155" stroke-width="1.6"/>
+<rect x="156" y="298" width="16" height="11" fill="#fff" stroke="#334155" stroke-width="1.2"/><rect x="152" y="300" width="8" height="3" fill="#fff" stroke="#334155"/><rect x="152" y="305" width="8" height="3" fill="#fff" stroke="#334155"/>
+<text x="97.0" y="312" font-size="10" fill="#475569" text-anchor="middle">«component»</text>
+<text x="97.0" y="332.0" font-size="12.5" font-weight="bold" fill="#0f172a" text-anchor="middle">App Cliente</text>
+<text x="97.0" y="347.0" font-size="12.5" font-weight="bold" fill="#0f172a" text-anchor="middle">(Web, Mobile, TV)</text>
+<rect x="30" y="110" width="150" height="80" rx="3" fill="#dbeafe" stroke="#334155" stroke-width="1.6"/>
+<rect x="156" y="118" width="16" height="11" fill="#fff" stroke="#334155" stroke-width="1.2"/><rect x="152" y="120" width="8" height="3" fill="#fff" stroke="#334155"/><rect x="152" y="125" width="8" height="3" fill="#fff" stroke="#334155"/>
+<text x="97.0" y="132" font-size="10" fill="#475569" text-anchor="middle">«component»</text>
+<text x="97.0" y="152.0" font-size="12.5" font-weight="bold" fill="#0f172a" text-anchor="middle">Painel Admin</text>
+<text x="97.0" y="167.0" font-size="12.5" font-weight="bold" fill="#0f172a" text-anchor="middle">(conteúdo)</text>
+<rect x="235" y="60" width="180" height="70" rx="3" fill="#e5e7eb" stroke="#334155" stroke-width="1.6"/>
+<rect x="391" y="68" width="16" height="11" fill="#fff" stroke="#334155" stroke-width="1.2"/><rect x="387" y="70" width="8" height="3" fill="#fff" stroke="#334155"/><rect x="387" y="75" width="8" height="3" fill="#fff" stroke="#334155"/>
+<text x="317.0" y="82" font-size="10" fill="#475569" text-anchor="middle">«component»</text>
+<text x="317.0" y="97.0" font-size="12.5" font-weight="bold" fill="#0f172a" text-anchor="middle">Gateway de Pagamento</text>
+<text x="317.0" y="112.0" font-size="12.5" font-weight="bold" fill="#0f172a" text-anchor="middle">(externo)</text>
+<rect x="250" y="290" width="150" height="80" rx="3" fill="#fef3c7" stroke="#334155" stroke-width="1.6"/>
+<rect x="376" y="298" width="16" height="11" fill="#fff" stroke="#334155" stroke-width="1.2"/><rect x="372" y="300" width="8" height="3" fill="#fff" stroke="#334155"/><rect x="372" y="305" width="8" height="3" fill="#fff" stroke="#334155"/>
+<text x="317.0" y="312" font-size="10" fill="#475569" text-anchor="middle">«component»</text>
+<text x="317.0" y="332.0" font-size="12.5" font-weight="bold" fill="#0f172a" text-anchor="middle">API Gateway /</text>
+<text x="317.0" y="347.0" font-size="12.5" font-weight="bold" fill="#0f172a" text-anchor="middle">Load Balancer</text>
+<rect x="250" y="520" width="140" height="70" rx="3" fill="#fef3c7" stroke="#334155" stroke-width="1.6"/>
+<rect x="366" y="528" width="16" height="11" fill="#fff" stroke="#334155" stroke-width="1.2"/><rect x="362" y="530" width="8" height="3" fill="#fff" stroke="#334155"/><rect x="362" y="535" width="8" height="3" fill="#fff" stroke="#334155"/>
+<text x="312.0" y="542" font-size="10" fill="#475569" text-anchor="middle">«component»</text>
+<text x="312.0" y="565.0" font-size="12.5" font-weight="bold" fill="#0f172a" text-anchor="middle">CDN</text>
+<rect x="470" y="60" width="250" height="80" rx="3" fill="#dcfce7" stroke="#334155" stroke-width="1.6"/>
+<rect x="696" y="68" width="16" height="11" fill="#fff" stroke="#334155" stroke-width="1.2"/><rect x="692" y="70" width="8" height="3" fill="#fff" stroke="#334155"/><rect x="692" y="75" width="8" height="3" fill="#fff" stroke="#334155"/>
+<text x="587.0" y="82" font-size="10" fill="#475569" text-anchor="middle">«component»</text>
+<text x="587.0" y="110.0" font-size="12.5" font-weight="bold" fill="#0f172a" text-anchor="middle">Serviço de Busca</text>
+<rect x="470" y="190" width="250" height="230" rx="4" fill="#f0fdf4" stroke="#334155" stroke-width="1.8"/>
+<text x="595" y="208" font-size="10" fill="#475569" text-anchor="middle">«component»</text>
+<text x="595" y="224" font-size="12.5" font-weight="bold" fill="#0f172a" text-anchor="middle">Backend Principal (Monolito Modular)</text>
+<rect x="485" y="234" width="220" height="28" rx="3" fill="#dcfce7" stroke="#334155" stroke-width="1.2"/><text x="595" y="252" font-size="12" fill="#0f172a" text-anchor="middle">Autenticação e Contas</text>
+<rect x="485" y="270" width="220" height="28" rx="3" fill="#dcfce7" stroke="#334155" stroke-width="1.2"/><text x="595" y="288" font-size="12" fill="#0f172a" text-anchor="middle">Assinaturas e Cobrança</text>
+<rect x="485" y="306" width="220" height="28" rx="3" fill="#dcfce7" stroke="#334155" stroke-width="1.2"/><text x="595" y="324" font-size="12" fill="#0f172a" text-anchor="middle">Catálogo</text>
+<rect x="485" y="342" width="220" height="28" rx="3" fill="#dcfce7" stroke="#334155" stroke-width="1.2"/><text x="595" y="360" font-size="12" fill="#0f172a" text-anchor="middle">Reprodução</text>
+<rect x="485" y="378" width="220" height="28" rx="3" fill="#dcfce7" stroke="#334155" stroke-width="1.2"/><text x="595" y="396" font-size="12" fill="#0f172a" text-anchor="middle">Histórico</text>
+<rect x="800" y="110" width="150" height="70" rx="3" fill="#fef3c7" stroke="#334155" stroke-width="1.6"/>
+<rect x="926" y="118" width="16" height="11" fill="#fff" stroke="#334155" stroke-width="1.2"/><rect x="922" y="120" width="8" height="3" fill="#fff" stroke="#334155"/><rect x="922" y="125" width="8" height="3" fill="#fff" stroke="#334155"/>
+<text x="867.0" y="132" font-size="10" fill="#475569" text-anchor="middle">«component»</text>
+<text x="867.0" y="155.0" font-size="12.5" font-weight="bold" fill="#0f172a" text-anchor="middle">Cache (Redis)</text>
+<rect x="800" y="260" width="150" height="80" rx="3" fill="#fce7f3" stroke="#334155" stroke-width="1.6"/>
+<rect x="926" y="268" width="16" height="11" fill="#fff" stroke="#334155" stroke-width="1.2"/><rect x="922" y="270" width="8" height="3" fill="#fff" stroke="#334155"/><rect x="922" y="275" width="8" height="3" fill="#fff" stroke="#334155"/>
+<text x="867.0" y="282" font-size="10" fill="#475569" text-anchor="middle">«component»</text>
+<text x="867.0" y="302.0" font-size="12.5" font-weight="bold" fill="#0f172a" text-anchor="middle">Banco Relacional</text>
+<text x="867.0" y="317.0" font-size="12.5" font-weight="bold" fill="#0f172a" text-anchor="middle">(Primário)</text>
+<rect x="800" y="400" width="150" height="80" rx="3" fill="#fce7f3" stroke="#334155" stroke-width="1.6"/>
+<rect x="926" y="408" width="16" height="11" fill="#fff" stroke="#334155" stroke-width="1.2"/><rect x="922" y="410" width="8" height="3" fill="#fff" stroke="#334155"/><rect x="922" y="415" width="8" height="3" fill="#fff" stroke="#334155"/>
+<text x="867.0" y="422" font-size="10" fill="#475569" text-anchor="middle">«component»</text>
+<text x="867.0" y="442.0" font-size="12.5" font-weight="bold" fill="#0f172a" text-anchor="middle">Banco Relacional</text>
+<text x="867.0" y="457.0" font-size="12.5" font-weight="bold" fill="#0f172a" text-anchor="middle">(Réplica)</text>
+<rect x="450" y="520" width="150" height="70" rx="3" fill="#fce7f3" stroke="#334155" stroke-width="1.6"/>
+<rect x="576" y="528" width="16" height="11" fill="#fff" stroke="#334155" stroke-width="1.2"/><rect x="572" y="530" width="8" height="3" fill="#fff" stroke="#334155"/><rect x="572" y="535" width="8" height="3" fill="#fff" stroke="#334155"/>
+<text x="517.0" y="542" font-size="10" fill="#475569" text-anchor="middle">«component»</text>
+<text x="517.0" y="557.0" font-size="12.5" font-weight="bold" fill="#0f172a" text-anchor="middle">Armazenamento</text>
+<text x="517.0" y="572.0" font-size="12.5" font-weight="bold" fill="#0f172a" text-anchor="middle">de Objetos</text>
+<rect x="670" y="520" width="150" height="70" rx="3" fill="#dcfce7" stroke="#334155" stroke-width="1.6"/>
+<rect x="796" y="528" width="16" height="11" fill="#fff" stroke="#334155" stroke-width="1.2"/><rect x="792" y="530" width="8" height="3" fill="#fff" stroke="#334155"/><rect x="792" y="535" width="8" height="3" fill="#fff" stroke="#334155"/>
+<text x="737.0" y="542" font-size="10" fill="#475569" text-anchor="middle">«component»</text>
+<text x="737.0" y="557.0" font-size="12.5" font-weight="bold" fill="#0f172a" text-anchor="middle">Worker de</text>
+<text x="737.0" y="572.0" font-size="12.5" font-weight="bold" fill="#0f172a" text-anchor="middle">Transcodificação</text>
+<rect x="900" y="520" width="150" height="70" rx="3" fill="#fef3c7" stroke="#334155" stroke-width="1.6"/>
+<rect x="1026" y="528" width="16" height="11" fill="#fff" stroke="#334155" stroke-width="1.2"/><rect x="1022" y="530" width="8" height="3" fill="#fff" stroke="#334155"/><rect x="1022" y="535" width="8" height="3" fill="#fff" stroke="#334155"/>
+<text x="967.0" y="542" font-size="10" fill="#475569" text-anchor="middle">«component»</text>
+<text x="967.0" y="557.0" font-size="12.5" font-weight="bold" fill="#0f172a" text-anchor="middle">Fila de</text>
+<text x="967.0" y="572.0" font-size="12.5" font-weight="bold" fill="#0f172a" text-anchor="middle">Mensagens</text>
+<text x="30" y="650" font-size="11" fill="#64748b">As setas partem de quem chama (dependência). Azul = clientes | amarelo = infraestrutura | verde = serviços | rosa = dados | cinza = sistema externo | vermelho tracejado = replicação (SPOF resolvido)</text><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTowNmIwZTg2MC0xMzJmLTRlM2EtYWU3Zi04ZGZiMWI1MTFlZGMAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaA56n+H98rcWtozKaQgDeQQAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpiNWZjNDc0Yy1jMzJjLTQ0ZDgtODM2Ny1lODRhZGIxMzIwODlscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoyMjwK4Xuuywsj0sTE7w3vwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggnmvzpaIrNYQdb1HCk9LByqSNLAtNKdPv1ut+0nueTxGkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaEpxSMDt7VYAOAWHF2jsYWMAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIPS0mAzWXMti/CSAmLjxZA40vmYcVTH8s6keup+dHFJSZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTZyZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjA2YjBlODYwLTEzMmYtNGUzYS1hZTdmLThkZmIxYjUxMWVkYy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjJkMTQ1N2NkLTAzNTEtNDY0Ny1hMGQyLTY2NDU5NWI5NGU3MHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCea/Olois1hB1vUcKT0sHKpI0sC00p0+/W637Se55PEaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggsfaxbEFMLRvtzDo+7EWM5sUcpV2bsy2ZxjlIRAAazxmiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg9vhOUFP6qAU7l25UeaI135qDtvEaouwWjp1KJb2asFB0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQOWBr4SZI3DtUkbW1NBFmnXWFw4ictrMZ/vgnEEBVYqv5MY591BOEFlUV/xEuRmKDi1YFnAcw/w9AWOSo1KNkSM=</c2pa:manifest></metadata></svg>
